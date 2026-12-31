@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/UltimateHub-exe/assets/releases/download/v1.0.1/VeilHub.exe",
-  "sha256": "2052E194974C7C2F95EBFC3ECE80057837875E467180DB1447E908625248C3A5",
-  "notes": "Special rod support"
+  "version": "1.0.2",
+  "url": "https://github.com/UltimateHub-exe/assets/releases/download/v1.0.2/VeilHub.exe",
+  "sha256": "7B4D49BD4298355123AB81086F7D0E2142DDBCD1CD1ED7319C6EACFFDDB4CC40",
+  "notes": "Smaller default UI with Swift tab rail and winged-skull emblem; fixed focus loss and invisible UI on open/minimize."
 }
