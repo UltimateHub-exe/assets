@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/UltimateHub-exe/assets/releases/download/v1.0.2/VeilHub.exe",
-  "sha256": "7B4D49BD4298355123AB81086F7D0E2142DDBCD1CD1ED7319C6EACFFDDB4CC40",
-  "notes": "Smaller default UI with Swift tab rail and winged-skull emblem; fixed focus loss and invisible UI on open/minimize."
+  "version": "1.0.3",
+  "url": "https://github.com/UltimateHub-exe/assets/releases/download/v1.0.3/VeilHub.exe",
+  "sha256": "5A760AB454BF9630791F10262E160A6BD550FF102B2BE7A823489C4CD842C72B",
+  "notes": "Fixed Fisch Teleport offset loading from cached offsets; Teleport status now fades out after a few seconds."
 }
